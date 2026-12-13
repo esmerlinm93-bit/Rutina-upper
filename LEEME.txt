@@ -1,0 +1,13 @@
+RUTINA UPPER · JARVIS  (v9 completa)
+
+INSTALAR EN ANDROID (gratis)
+1) Sube TODA esta carpeta a un hosting https gratuito:
+   - Netlify Drop: entra a app.netlify.com/drop y arrastra la carpeta.
+   - GitHub Pages: crea un repo, sube los archivos, Settings > Pages > rama main.
+   - Cloudflare Pages: Workers & Pages > Create > Upload assets.
+2) Abre la dirección https en Chrome del celular > menú ⋮ > "Instalar app".
+3) Abre una vez con internet; desde entonces funciona sin conexión.
+Actualizar: vuelve a subir los archivos; la app avisa "Nueva versión lista" y tus datos se conservan.
+Sin hosting: abre index.html directamente (todo funciona salvo instalación/offline de PWA).
+
+RESPALDO: Ajustes > Respaldo (compartir a Drive/WhatsApp). No hay nube: los datos viven en el teléfono.
